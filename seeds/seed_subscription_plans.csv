@@ -1,0 +1,3 @@
+plan_id,plan_name,monthly_price_usd,billing_cycle
+1,Monthly Pro,19.99,monthly
+2,Annual Pro,99.99,yearly
