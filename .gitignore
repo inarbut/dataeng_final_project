@@ -1,5 +1,0 @@
-data/*.json
-data/*.csv
-.DS_Store
-__pycache__/
-*.db
